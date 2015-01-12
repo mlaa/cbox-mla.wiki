@@ -16,7 +16,7 @@ An aggregated list of open GitHub issues can be found [on the waffle board](http
 ##How to Vote for Issues
 
  * Click on any issue number (click the number itself). 
- * Add a comment with the text: `:+1`. This gets rendered as :+1. 
+ * Add a comment with the text: `:+1`. This gets rendered as a thumbs-up icon. 
  * Better yet, add a comment explaining why you think the bug should be fixed, or why the new feature should be implemented. 
 
 ##How to Prioritize Issues
