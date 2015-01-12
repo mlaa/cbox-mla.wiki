@@ -1,7 +1,7 @@
 #MLA Commons Workflow Notes
-This document describes ideas for a development workflow for _MLA Commons_ using GitHub issues, optionally in conjunction with the [kanban board](http://en.wikipedia.org/wiki/Kanban_board) waffle.io. Feel free to edit this document as you see fit. 
+This document describes ideas for a development workflow for _MLA Commons_ using GitHub issues, optionally in conjunction with the [kanban board](http://en.wikipedia.org/wiki/Kanban_board) [waffle.io](http://waffle.io). Feel free to edit this document as you see fit. 
 
-The issues described below can be found at waffle.io/mlaa/cbox-mla, and at github.com/mlaa/cbox-mla. The waffle.io board is an aggregated list of all the repositories (listed in "[Repositories](#repositories)" below), and the github issue list is the issues for the main _Commons_ theme. 
+An aggregated list of open GitHub issues can be found [on the waffle board](http://waffle.io/mlaa/cbox-mla). Issues for individual repositories can be found on the issue trackers for those repositories (see "[Repositories](#repositories)" below), the most notable of which is at https://github.com/mlaa/cbox-mla/issues. 
 
 ##Prerequisites
 
@@ -9,7 +9,7 @@ The issues described below can be found at waffle.io/mlaa/cbox-mla, and at githu
 
 ##How to Create a New Issue
  
- * Click the blue button "Add Issue" at the top of the waffle.io board at https://waffle.io/mlaa/cbox-mla 
+ * Click the blue button "Add Issue" at the top of the waffle.io board at https://waffle.io/mlaa/cbox-mla. 
  * Alternatively, visit https://github.com/mlaa/cbox-mla/issues/new, or the issue tracker for the appropriate repository (see "[Repositories](#repositories)," below). 
  * Add any applicable labels. See "[Labels](#labels)" below. 
 
@@ -17,8 +17,9 @@ The issues described below can be found at waffle.io/mlaa/cbox-mla, and at githu
 
  * Click on any issue number (click the number itself). 
  * Add a comment with the text: `:+1`. This gets rendered as :+1. 
+ * Better yet, add a comment explaining why you think the bug should be fixed, or why the new feature should be implemented. 
 
-##How to Prioritize Issues 
+##How to Prioritize Issues
 
  * To mark an issue as high priority, click on that issue number, choose "Labels," and then add the label "priority." 
  * To mark an issue as normal priority, remove any `priority` or `wishlist` labels it might have. 
@@ -42,7 +43,7 @@ See also "[Labels](#labels)" below.
 
 ###These labels can be used to place issues in the workflow: 
 
-(Alternatively, drag issues to columns in waffle.io.)
+(Alternatively, drag issues to the appropriate columns in waffle.io.)
 
  * `ready` - issues that have been confirmed and are ready for development. 
  * `onhold` - issues that are awaiting confirmation, discussion, or are contingent on fixing another issue first. 
@@ -64,7 +65,7 @@ See also "[Labels](#labels)" below.
  * `question` - questions for discussion. 
 
 ##Repositories
-Code for _MLA Commons_ resides in a few different GitHub repositories. The "master" repository is (traditionally, at least) [cbox-mla](http://github.com/mlaa/cbox-mla). If you're unsure of where to add an issue, feel free to add it to [the issue tracker for cbox-mla](http://github.com/mlaa/cbox-mla/issues). If you want to get more specific, though, here's a list of _MLA Commons_ pages with their corresponding repositories: 
+Code for _MLA Commons_ components resides in a few different GitHub repositories. The "master" repository is (traditionally, at least) [cbox-mla](http://github.com/mlaa/cbox-mla). If you're unsure of where to add an issue, feel free to add it to [the issue tracker for cbox-mla](http://github.com/mlaa/cbox-mla/issues). If you want to get more specific, though, here's a list of _MLA Commons_ pages with their corresponding repositories: 
 
  * Group directory, member directory, main activity stream, everything else: [cbox-mla](http://github.com/mlaa/cbox-mla). 
  * Themes for FAQ, From the President, From the Executive Director, and other official MLA blogs: [cbox-mla-blog](https://github.com/mlaa/cbox-mla-blog). 
