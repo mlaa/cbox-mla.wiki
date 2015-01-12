@@ -40,6 +40,7 @@ See also "[Labels](#labels)" below.
  * `enhancement` - ideas for new features or other improvements to the site beyond the fixing of problems. 
  * `UI` - anything relating to user interface. Does a button look strange? Is some text wrapping in an unexpected way? These impact the user interface. 
  * `mobile` - issues related to the mobile design, or how the _Commons_ looks on phones and tablets (browser widths less than 768 pixels). 
+ * `content` - changes that need to take place in the content of the site, usually by editing a component using the WordPress front-end interface. 
 
 ###These labels can be used to place issues in the workflow: 
 
