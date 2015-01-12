@@ -1,4 +1,4 @@
-#MLA Commons Workflow Notes
+#MLA Commons Workflow 
 This document describes ideas for a development workflow for _MLA Commons_ using GitHub issues, optionally in conjunction with the [kanban board](http://en.wikipedia.org/wiki/Kanban_board) [waffle.io](http://waffle.io). Feel free to edit this document as you see fit. 
 
 An aggregated list of open GitHub issues can be found [on the waffle board](http://waffle.io/mlaa/cbox-mla). Issues for individual repositories can be found on the issue trackers for those repositories (see "[Repositories](#repositories)" below), the most notable of which is at https://github.com/mlaa/cbox-mla/issues. 
