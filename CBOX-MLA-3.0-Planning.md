@@ -8,9 +8,21 @@ Ideally, this sort of project could be undertaken in cooperation with the CBOX f
 
 A new CBOX theme could be written based on [underscores](http://underscores.me), which uses the Buddypress Theme Compat instead of the old templating system.  
 
-Starter Themes and CSS Frameworks: 
- * Underscores + Foundation
-   - [on integrating underscores and foundation](http://serverpress.com/news/building-a-blueprint-with-underscores-and-foundation/)
- * [JointsWP, a blank starter theme with Foundation + SASS](http://jointswp.com/)
- * [FoundationPress, Foundation's WordPress theme](http://foundationpress.olefredrik.com/)
- * Bootstrap?
+### Starter Themes and CSS Frameworks
+
+* Underscores + Foundation
+  - [on integrating underscores and foundation](http://serverpress.com/news/building-a-blueprint-with-underscores-and-foundation/)
+* [JointsWP, a blank starter theme with Foundation + SASS](http://jointswp.com/)
+* [FoundationPress, Foundation's WordPress theme](http://foundationpress.olefredrik.com/)
+* ~~Bootstrap~~ (too heavy)
+* [GitHub Primer](http://primercss.io) (new, lightweight)
+* We should also take note of [WordPress's own CSS standards](http://make.wordpress.org/core/handbook/coding-standards/css/)
+* [SASS Guidelines](http://sass-guidelin.es) seem to provide enough opinion to prevent bikeshedding, but not so much as to be overwhelming
+
+
+### Principles and guidelines
+
+* DRY
+* Mobile-first
+* Behavioral specs
+* WP/BP unit-testing and CI
