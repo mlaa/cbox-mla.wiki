@@ -14,7 +14,7 @@ _MLA Commons_ version 2.3.0 features a number of major changes. Among them:
 
 ### Test CBOX-Auth Functionality 
  
- * Log in. 
+ * Visit [the test server](https://thoreau.mlacommons.org), and log in. 
    - Were you able to log in? 
  * Visit your profile by clicking on your avatar on the right of the black toolbar. 
    - Notice that your title and institutional affiliation have probably changed to reflect what is in the member database. Does everything look OK? Abbreviations ("Mod Lang Assn") are to be expected. 
