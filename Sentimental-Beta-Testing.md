@@ -1,5 +1,3 @@
-#Sentimental Beta Testing
-
 Thanks for helping to beta-test the latest version of _MLA Commons_! In the words of Frank O'Hara, I think you're great, and so does everyone else. Following is a short list of changes you'll see, and instructions for ways to try out these changes. Also, feel free to play around, and try anything else you can think of. Please note that anything you do on the test server will be lost when beta testing is over, and will not affect the live _Commons_ site, *except* for group membership changes. That's to say, if you join a discussion group or leave a committee on the test _Commons_, this will affect your actual membership to this organization in the member database, so make sure to revert any changes you make to your group membership.
 
 ## Changelog
