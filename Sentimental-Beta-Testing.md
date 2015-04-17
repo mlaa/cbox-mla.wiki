@@ -33,14 +33,13 @@ Please report any issues you find in [the cbox-auth issue tracker](https://githu
 ### Test the New CBOX-MLA-Blog Theme
 
  * Visit these pages: 
-   - https://faq.thoreau.mlacommons.org/  
-   - https://news.thoreau.mlacommons.org/  
-   - https://execdirector.thoreau.mlacommons.org/  
    - https://president.thoreau.mlacommons.org/  
-   - https://pmla.thoreau.mlacommons.org/  
+   - https://execdirector.thoreau.mlacommons.org/  
+   - https://executivecouncil.thoreau.mlacommons.org/  
    - https://convention.thoreau.mlacommons.org/  
-   - https://executivecouncil.thoreau.mlacommons.org/  
-   - https://executivecouncil.thoreau.mlacommons.org/  
+   - https://news.thoreau.mlacommons.org/  
+   - https://faq.thoreau.mlacommons.org/  
+   - https://pmla.thoreau.mlacommons.org/  
  * Do you see any problems with the theme? Does it look or behave strangely in any way? Is the same content displayed as the current commons.mla.org version of that site?  
 
 Please report any issues you find in [the cbox-mla-blog issue tracker](https://github.com/mlaa/cbox-mla-blog/issues).   
@@ -50,3 +49,9 @@ Please report any issues you find in [the cbox-mla-blog issue tracker](https://g
  * On the Groups Directory, click "Create Group." 
  * On the last tab of the group creation process, called "Send Invites," try typing someone's name in the text entry box. Don't worry, this won't actually send that person an invite—email has been disabled on the test server. 
    - Does it autocomplete the person's name and username? 
+
+Please report any issues you find in [the cbox-mla issue tracker](https://github.com/mlaa/cbox-mla/issues). 
+
+## Thanks!
+
+Thanks for helping to test the new version of _MLA Commons_! If you see any issues that don't fit anywhere else, feel free to add them to [the cbox-mla issue tracker](https://github.com/mlaa/cbox-mla/issues).
