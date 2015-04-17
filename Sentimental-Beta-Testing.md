@@ -3,13 +3,12 @@
 Thanks for helping to beta-test the latest version of _MLA Commons_! In the words of Frank O'Hara, I think you're great, and so does everyone else. Following is a short list of changes you'll see, and instructions for ways to try out these changes. Also, feel free to play around, and try anything else you can think of. Please note that anything you do on the test server will be lost when beta testing is over, and will not affect the live _Commons_ site, *except* for group membership changes. That's to say, if you join a discussion group or leave a committee on the test _Commons_, this will affect your actual membership to this organization in the member database, so make sure to revert any changes you make to your group membership.
 
 ## Changelog
-_MLA Commons_ version 2.3.0 features a number of major changes. In order of importance, those include: 
+_MLA Commons_ version 2.3.0 features a number of major changes. Among them:  
 
  * Member names, titles, institutional affiliations, and email addresses are now dynamically synced with the member database. 
- * Live group and member syncing with a new major version of the [cbox-auth](https://github.com/mlaa/cbox-auth) plugin 
-   - With the old system, member and group data was synced when users logged in. With the new system, this data is dynamically synced when loading a group or member page, for a maximum of once per hour. (That interval is configurable.)
- * A new theme has been written for official MLA blogs. 
- * Members can now invite non-contacts to newly-created groups, thanks to Boone's Invite Anyone plugin. 
+ * Group membership data is now synced with the member database whenever anyone visits that group or member page (for a maximum sync of around once per hour at the moment). 
+ * Official MLA blogs now have a new theme.  
+ * Members can now invite non-contacts to newly-created groups, thanks to Boone's "Invite Anyone" plugin. 
 
 ## Beta Testing Instructions
 
