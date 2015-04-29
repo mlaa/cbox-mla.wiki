@@ -1,4 +1,4 @@
-_MLA Commons_ version 2.3.0 launches today, which includes these new features: 
+_MLA Commons_ version 2.3.0 launches today, and includes these new features: 
  * Your membership information, including your name, e-mail address, and institutional affiliation, is now automatically imported from the information you entered on [mla.org](http://www.mla.org). We use abbreviations for some common words, so you might notice your institutional affiliation change from, say, "Yoknapatawpha University" to "Yoknapatawpha U."
  * Group membership data are now dynamically synced.
  * The theme used for official sites has been redesigned. Sites like _News from the MLA_ and _From the President_ now have a cleaner, more mobile-friendly look and feel.
