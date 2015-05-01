@@ -23,10 +23,14 @@ A new CBOX theme could be written based on [underscores](http://underscores.me),
 * [WordPress CSS standards](http://make.wordpress.org/core/handbook/coding-standards/css/)
 * [SASS Guidelines](http://sass-guidelin.es) seem to provide enough opinion to prevent bikeshedding, but not so much as to be overwhelming
 
+## Code Features
+
+* [CSS3 Flexbox](http://learnlayout.com/flexbox.html)?
+
 ## Development Stack
 
 ### Dev Ops
-* Grunt
+* Grunt / Gulp
 * LiveReload
 
 ### Starter Themes and CSS Frameworks
@@ -36,6 +40,7 @@ A new CBOX theme could be written based on [underscores](http://underscores.me),
 * [JointsWP, a blank starter theme with Foundation + SASS](http://jointswp.com/)
 * [FoundationPress, Foundation's WordPress theme](http://foundationpress.olefredrik.com/)
 * [GitHub Primer](http://primercss.io) (new, lightweight)
+* [EMI](https://github.com/zoerooney/Emi) - ([generator](https://github.com/zoerooney/yo-emi))
 
 ### Package Management
 * Bower?
