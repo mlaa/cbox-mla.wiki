@@ -1,0 +1,35 @@
+- [ ] Home
+- [ ] Groups (Directory) 
+   - [ ] Single Group
+     - [ ] Group Discussion
+     - [ ] Group Activity
+     - [ ] Group Deposits
+     - [ ] Group Docs
+     - [ ] Group Files
+     - [ ] Group Members
+     - [ ] Group Management
+     - [ ] Group Creation
+ - [ ] Members (Directory) 
+     - [ ] Member Portfolio
+     - [ ] Member Overview ("View this member's Commons activity.") 
+       - [ ] Member Activity Stream
+       - [ ] Member Site List
+       - [ ] Member Contacts 
+       - [ ] Member Groups
+- [ ] My Commons
+   - [ ] Self Activity Stream
+   - [ ] Self Site List
+   - [ ] Self Contacts 
+   - [ ] Self Groups
+   - [ ] Notifications
+   - [ ] Messages
+- [ ] Self Portfolio (Currently the target of one's own avatar in the upper-right corner) 
+  - [ ] Edit Self Portfolio
+- [ ] Sites (Directory)
+ - [ ] Site Creation 
+- [ ] Activity Stream 
+- [ ] CORE
+- [ ] Publications
+- [ ] Generic Page (i.e. "Careers")
+- [ ] Search Results
+- [ ] Help
