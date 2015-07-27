@@ -12,13 +12,15 @@
  * $99 one-time fee for private and/or multi-user accounts
  * looks powerful, has version control
 
-# fluidui.com
+# Fluid UI
+https://fluidui.com
   * Web based :+1:
   * High and low fidelity mockups
   * Over 3500 widgets and ability to customise widgets
   * User testing on actual device
 
-# Mockingbird - https://gomockingbird.com/mockingbird/#
+# Mockingbird - 
+https://gomockingbird.com/mockingbird/#
  * looks a little unpolished
 
 # Wireframe.cc 
